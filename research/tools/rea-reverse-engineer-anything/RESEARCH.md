@@ -83,3 +83,11 @@ https://docs.google.com/document/d/1o3F9VjJquJe2fv0oO2l7vQN7WBL2iqkX3Q2pNBzYPG4/
 - GitHub repository is an owner-associated SOFTWARE record, NOT a declaration that VDP has adopted GitHub as canonical (VDP LIVE control says Drive primary, GitHub deferred).
 - VDP-RE-SOFTWARE-001 and VDP-RE-HARDWARE-001 were newly assigned provisional node IDs in the VDP Oct 15 directory, historic IDs unresolved.
 - Do not fabricate receiver acknowledgments, purchase costs, scans, decrypted firmware, test results, new project/node IDs or control approvals.
+
+## TURN_RECORD — VDP-RE-TOOL-REA-TURN-20261201-001
+USER_ORDER: Persist all earlier REA findings to suitable already existing repositories, provide evidence of commits/readbacks and backup history, then find same-day Honda motorcycle key cutting.
+DISPATCH: Existing VDP incubator RE-Software context; VDP Google Drive remains canonical; GitHub PC-software repository is a secondary topic-specific research copy. No unrelated repo write.
+RESULT_GITHUB: This file and separate source-backed backup generations persisted via authenticated GitHub Git Data/Contents APIs; readbacks checked after writes. See commit receipts in final assistant response. No installer executed.
+RESULT_DRIVE: Separate native Google Doc, CURRENT and PREVIOUS (if verified), with provider readback to be recorded independently.
+RECOVERY: Preserve upstream links, this file revision history and backup filenames. Do not overwrite an existing software artifact or invent installation status.
+NEXT_GATE: Source-linked pilot on a locally accessible, authorized test binary with repeatable test cases.
