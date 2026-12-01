@@ -91,3 +91,11 @@ RESULT_GITHUB: This file and separate source-backed backup generations persisted
 RESULT_DRIVE: Separate native Google Doc, CURRENT and PREVIOUS (if verified), with provider readback to be recorded independently.
 RECOVERY: Preserve upstream links, this file revision history and backup filenames. Do not overwrite an existing software artifact or invent installation status.
 NEXT_GATE: Source-linked pilot on a locally accessible, authorized test binary with repeatable test cases.
+
+## PROVIDER READBACK CLOSEOUT — R003 / 01DEC26
+DRIVE_CANONICAL: https://docs.google.com/document/d/1HRYbrHkHn58WR7n5OodrocjNeOXGJRuZEsLjdN3biJs/edit
+DRIVE_PREVIOUS_R001: https://docs.google.com/document/d/165StBUXc4Qe51U5ySD8oyHo4Wljtgeqk-VpA8pcUtI8/edit
+DRIVE_CURRENT_R002: https://docs.google.com/document/d/1qYcu4IlmpRHbb8Ww32rdgHAp9IXBHFqcnwtNqSzy14g/edit
+DRIVE_PROVIDER_READBACK: PASS; LIVE and CURRENT are content-identical; PREVIOUS lacks new turn record and retains original R001 source research.
+GITHUB_R002_PROVIDER_READBACK: PASS; canonical matched CURRENT_R002, PREVIOUS_R001 and TURN_RECORD independently matched expected historical content.
+NOTE: The authoritative VDP control document itself was read but NOT modified. VDP specialist identity and central PBG adoption remain unresolved. No REA installation or execution has been claimed.
